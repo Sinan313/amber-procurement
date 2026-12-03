@@ -1,0 +1,34 @@
+[
+  {
+    "id": "S1",
+    "description": "480 V main-tie-main switchgear lineup"
+  },
+  {
+    "id": "S2",
+    "description": "Factory witness test"
+  },
+  {
+    "id": "S3",
+    "description": "Delivery to site, including freight"
+  },
+  {
+    "id": "S4",
+    "description": "Offloading and rigging at site"
+  },
+  {
+    "id": "S5",
+    "description": "Startup and commissioning support"
+  },
+  {
+    "id": "S6",
+    "description": "Arc flash and coordination study"
+  },
+  {
+    "id": "S7",
+    "description": "Recommended spare parts kit"
+  },
+  {
+    "id": "S8",
+    "description": "Seismic certification"
+  }
+]

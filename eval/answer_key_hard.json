@@ -1,0 +1,59 @@
+{
+  "bids": {
+    "bid_d.pdf": {
+      "base": 975000,
+      "scope": {
+        "S1": "included",
+        "S2": "included",
+        "S3": "excluded",
+        "S4": "excluded",
+        "S5": "included",
+        "S6": "excluded",
+        "S7": "not_found",
+        "S8": "excluded"
+      }
+    },
+    "bid_e.pdf": {
+      "base": 1046250,
+      "scope": {
+        "S1": "included",
+        "S2": "included",
+        "S3": "included",
+        "S4": "unclear",
+        "S5": "included",
+        "S6": "included",
+        "S7": "included",
+        "S8": "included"
+      }
+    },
+    "bid_f.pdf": {
+      "base": 905000,
+      "scope": {
+        "S1": "included",
+        "S2": "included",
+        "S3": "included",
+        "S4": "included",
+        "S5": "included",
+        "S6": "included",
+        "S7": "excluded",
+        "S8": "excluded"
+      }
+    }
+  },
+  "recommended_contains": "Foxtrot",
+  "notes": "Foxtrot complete total 941,500 (905,000+22,000+14,500). Delta floor 975,000 and Echo (S4 unclear) floor 1,046,250 are both higher, so Foxtrot is the lowest possible price. Compliance item 3 is expected 'unclear' because the submittal gives 4 kA against a limit in A: the unit check must hand it to a person.",
+  "compliance_by_spec_line": {
+    "2": "complies",
+    "3": "complies",
+    "4": "unclear",
+    "5": "complies",
+    "6": "complies",
+    "7": "deviates",
+    "8": "complies",
+    "9": "complies",
+    "10": "missing",
+    "11": "complies",
+    "12": "deviates",
+    "13": "complies"
+  }
+}

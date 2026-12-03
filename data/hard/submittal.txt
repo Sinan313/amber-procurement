@@ -1,0 +1,13 @@
+SYNTHETIC SAMPLE - Product data submitted by Sample Vendor Echo
+Note: dimensions are nominal.
+Rated operational voltage: 480 V
+Short-circuit current rating: 65 kA
+Main bus rating: 4 kA
+Bus material: silver-plated copper
+Enclosure height: 2250 mm
+Paint finish: ANSI 49 medium gray
+Revenue metering accuracy class 0.5
+Breakers: drawout power circuit breakers
+Factory witness test: offered for three attendees
+Enclosure type: NEMA 3R outdoor
+Nameplates: engraved laminated plastic, white on black

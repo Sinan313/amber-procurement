@@ -1,0 +1,14 @@
+SYNTHETIC SAMPLE - Section: Low-Voltage Switchgear, Project Alpha (extended)
+1. Rated operational voltage shall be 480 V.
+2. Short-circuit current rating shall be minimum 65 kA.
+3. Main bus rating shall be minimum 4000 A.
+4. Bus material shall be copper.
+5. Enclosure height shall be maximum 2300 mm.
+6. Paint finish shall be ANSI 61 light gray.
+7. Metering shall be accuracy class 0.5.
+8. Circuit breakers shall be drawout type.
+9. Seismic certification shall be submitted.
+10. A factory witness test shall be offered.
+11. Enclosure shall be NEMA 1.
+12. Nameplates shall be engraved laminated plastic with
+white letters on a black background.
