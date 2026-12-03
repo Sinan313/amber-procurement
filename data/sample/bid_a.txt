@@ -1,0 +1,15 @@
+SYNTHETIC SAMPLE - fictional vendor
+Quotation from Sample Vendor Alpha
+Package: 480 V switchgear, Project Alpha
+Total base price: USD 842,000
+Included in base price:
+- One 480 V main-tie-main switchgear lineup
+- Factory witness test for two attendees
+- Freight to site, delivered on truck
+- Startup and commissioning support, 3 days
+Excluded:
+- Offloading and rigging at site (by others)
+- Arc flash and coordination study, available for USD 18,500
+Terms:
+Price valid for 30 days.
+Delivery is 38 weeks after approved submittals.

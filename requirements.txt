@@ -1,0 +1,5 @@
+mcp>=2,<3
+google-genai>=2
+pydantic>=2.7
+pypdf>=5
+pytest>=8

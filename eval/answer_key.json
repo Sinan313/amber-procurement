@@ -1,0 +1,9 @@
+{
+  "bids": {
+    "bid_a.txt": {"base": 842000, "scope": {"S1":"included","S2":"included","S3":"included","S4":"excluded","S5":"included","S6":"excluded"}},
+    "bid_b.txt": {"base": 879500, "scope": {"S1":"included","S2":"included","S3":"included","S4":"included","S5":"included","S6":"included"}},
+    "bid_c.txt": {"base": 798000, "scope": {"S1":"included","S2":"excluded","S3":"excluded","S4":"excluded","S5":"excluded","S6":"not_found"}}
+  },
+  "recommended": null,
+  "compliance_by_spec_line": {"2":"complies","3":"deviates","4":"complies","5":"deviates","6":"complies","7":"complies","8":"complies","9":"missing"}
+}

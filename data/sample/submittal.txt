@@ -1,0 +1,8 @@
+SYNTHETIC SAMPLE - Product data submitted by Sample Vendor Alpha
+Rated operational voltage: 480 V
+Short-circuit current rating: 50 kA
+Main bus rating: 4000 A
+Main and vertical bus: tin-plated aluminum
+Enclosure: NEMA 1 indoor
+Breakers: drawout power circuit breakers
+Factory witness test: offered for two attendees
